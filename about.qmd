@@ -7,7 +7,7 @@ toc: false
 ```{=html}
 <section class="page-header">
   <div class="section-inner">
-    <h1 class="page-title">Talks & Presentations</h1>
+    <div class="page-title" role="heading" aria-level="1">Talks & Presentations</div>
     <p class="page-subtitle">Slides from conferences, seminars, and workshops.</p>
   </div>
 </section>

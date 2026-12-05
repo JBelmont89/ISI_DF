@@ -10,6 +10,8 @@ website:
         text: Home
       - href: about.qmd
         text: Talks
+      - href: workshops.qmd
+        text: Workshops
     right:
       - icon: envelope
         href: mailto:Jafet.BelmontOsuna@glasgow.ac.uk
@@ -22,3 +24,4 @@ format:
     theme: [flatly, custom.scss]
     css: styles.css
     toc: false
+

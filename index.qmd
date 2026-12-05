@@ -138,6 +138,40 @@ toc: false
   </div>
 </section>
 
+<section class="workshops-section">
+  <div class="section-inner">
+    <h2 class="section-heading">Workshops & Tutorials</h2>
+
+    <!-- NEW WORKSHOP: copy one <a class="talk-card"> block (newest first);
+         the full card with the website preview goes in workshops.qmd -->
+
+    <div class="talks-grid">
+      <a class="talk-card" href="https://statsworkshops.github.io/SCME_2026/" target="_blank" rel="noopener">
+        <div class="talk-meta">Machine Learning in Ecology &middot; 2026</div>
+        <div class="talk-title">Species Distribution Modelling: A Machine Learning-based Approach</div>
+        <div class="talk-tag">Visit course website →</div>
+      </a>
+      <a class="talk-card" href="https://inlabru-courses.github.io/Pamplona2026/" target="_blank" rel="noopener">
+        <div class="talk-meta">Pamplona, Spain &middot; October 2026</div>
+        <div class="talk-title">Spatio-temporal models with <code>inlabru</code></div>
+        <div class="talk-tag">Visit workshop website →</div>
+      </a>
+      <a class="talk-card" href="https://ecol-stats.github.io/inlabru_workshop/BES_workshop/docs/" target="_blank" rel="noopener">
+        <div class="talk-meta">BES Annual Meeting &middot; Edinburgh &middot; December 2025</div>
+        <div class="talk-title">INLA and Beyond: Practical Spatial Modelling with <code>inlabru</code> for Ecological Research</div>
+        <div class="talk-tag">Visit workshop website →</div>
+      </a>
+      <a class="talk-card" href="https://ecol-stats.github.io/inlabru_workshop/Tromso/docs/" target="_blank" rel="noopener">
+        <div class="talk-meta">Tromsø, Norway &middot; November 2025</div>
+        <div class="talk-title">Spatial models for whale surveys with complex and non-systematic designs</div>
+        <div class="talk-tag">Visit workshop website →</div>
+      </a>
+    </div>
+
+    <a class="section-more" href="workshops.html">All workshops &amp; tutorials →</a>
+  </div>
+</section>
+
 <section class="supervision-section">
   <div class="section-inner">
     <h2 class="section-heading">PhD Supervision</h2>

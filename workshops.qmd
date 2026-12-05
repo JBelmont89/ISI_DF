@@ -1,0 +1,157 @@
+---
+title: " "
+pagetitle: "Workshops & Tutorials"
+page-layout: full
+toc: false
+---
+
+```{=html}
+<section class="page-header">
+  <div class="section-inner">
+    <div class="page-title" role="heading" aria-level="1">Workshops & Tutorials</div>
+    <p class="page-subtitle">Course websites with slides, practicals and materials from workshops and short courses.</p>
+  </div>
+</section>
+
+<section class="talks-full-section">
+  <div class="section-inner">
+
+    <!-- =====================================================
+         NEW YEAR: copy the whole <div class="talks-year"> block,
+         change the year, and put it ABOVE the previous year.
+         NEW WORKSHOP: copy one <article class="workshop-card"> block
+         into the right year (newest first) and change the website
+         address in the preview bar, iframe, preview link, title link
+         and buttons. Also add a simple card for it on the home page.
+         ===================================================== -->
+
+    <div class="talks-year">
+      <h2 class="talks-year-heading">2026</h2>
+      <div class="workshop-list">
+
+        <article class="workshop-card">
+          <div class="workshop-preview">
+            <div class="workshop-preview-bar" aria-hidden="true">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="url">statsworkshops.github.io/SCME_2026</span>
+            </div>
+            <div class="workshop-preview-frame">
+              <iframe src="https://statsworkshops.github.io/SCME_2026/" title="Preview of the course website" loading="lazy" tabindex="-1" aria-hidden="true" inert></iframe>
+            </div>
+            <a class="workshop-preview-link" href="https://statsworkshops.github.io/SCME_2026/" target="_blank" rel="noopener" aria-label="Open the course website"></a>
+          </div>
+          <div class="workshop-body">
+            <p class="workshop-meta">Machine Learning in Ecology &middot; 2026</p>
+            <h3 class="workshop-title"><a href="https://statsworkshops.github.io/SCME_2026/" target="_blank" rel="noopener">Species Distribution Modelling: A Machine Learning-based Approach</a></h3>
+            <p class="workshop-desc">A lecture and hands-on practical in R on machine-learning approaches to species distribution modelling: logistic regression, ridge, LASSO and elastic-net regularisation, and predictive validation, built around a case study of an invasive damselfly in Great Britain.</p>
+            <ul class="workshop-topics">
+              <li>Species distribution models</li>
+              <li>Regularisation</li>
+              <li>Model validation</li>
+              <li>R</li>
+            </ul>
+            <div class="workshop-links">
+              <a class="workshop-btn workshop-btn-primary" href="https://statsworkshops.github.io/SCME_2026/" target="_blank" rel="noopener">Course website →</a>
+              <a class="workshop-btn" href="https://statsworkshops.github.io/SCME_2026/Guest_Lecture.html" target="_blank" rel="noopener">Slides</a>
+              <a class="workshop-btn" href="https://statsworkshops.github.io/SCME_2026/practical.html" target="_blank" rel="noopener">Practical</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="workshop-card">
+          <div class="workshop-preview">
+            <div class="workshop-preview-bar" aria-hidden="true">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="url">inlabru-courses.github.io/Pamplona2026</span>
+            </div>
+            <div class="workshop-preview-frame">
+              <iframe src="https://inlabru-courses.github.io/Pamplona2026/" title="Preview of the workshop website" loading="lazy" tabindex="-1" aria-hidden="true" inert></iframe>
+            </div>
+            <a class="workshop-preview-link" href="https://inlabru-courses.github.io/Pamplona2026/" target="_blank" rel="noopener" aria-label="Open the workshop website"></a>
+          </div>
+          <div class="workshop-body">
+            <p class="workshop-meta">Pamplona, Spain &middot; 19&ndash;22 October 2026</p>
+            <h3 class="workshop-title"><a href="https://inlabru-courses.github.io/Pamplona2026/" target="_blank" rel="noopener">Spatio-temporal models with <code>inlabru</code></a></h3>
+            <p class="workshop-desc">A four-day workshop on modelling temporal, spatial and spatio-temporal data with the <code>inlabru</code> R package: from the <code>inlabru</code> workflow and time-series models, through areal data, geostatistics and point processes, to spatio-temporal and joint-likelihood models. Co-taught with Sara Martino and Janine Illian.</p>
+            <ul class="workshop-topics">
+              <li>Spatial statistics</li>
+              <li>Point processes</li>
+              <li>Spatio-temporal models</li>
+              <li>INLA / inlabru</li>
+            </ul>
+            <div class="workshop-links">
+              <a class="workshop-btn workshop-btn-primary" href="https://inlabru-courses.github.io/Pamplona2026/" target="_blank" rel="noopener">Workshop website →</a>
+              <a class="workshop-btn" href="https://github.com/inlabru-courses/Pamplona2026" target="_blank" rel="noopener">Materials on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="talks-year">
+      <h2 class="talks-year-heading">2025</h2>
+      <div class="workshop-list">
+
+        <article class="workshop-card">
+          <div class="workshop-preview">
+            <div class="workshop-preview-bar" aria-hidden="true">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="url">ecol-stats.github.io/inlabru_workshop/BES_workshop</span>
+            </div>
+            <div class="workshop-preview-frame">
+              <iframe src="https://ecol-stats.github.io/inlabru_workshop/BES_workshop/docs/" title="Preview of the workshop website" loading="lazy" tabindex="-1" aria-hidden="true" inert></iframe>
+            </div>
+            <a class="workshop-preview-link" href="https://ecol-stats.github.io/inlabru_workshop/BES_workshop/docs/" target="_blank" rel="noopener" aria-label="Open the workshop website"></a>
+          </div>
+          <div class="workshop-body">
+            <p class="workshop-meta">BES Annual Meeting &middot; Edinburgh &middot; December 2025</p>
+            <h3 class="workshop-title"><a href="https://ecol-stats.github.io/inlabru_workshop/BES_workshop/docs/" target="_blank" rel="noopener">INLA and Beyond: Practical Spatial Modelling with <code>inlabru</code> for Ecological Research</a></h3>
+            <p class="workshop-desc">A half-day workshop at the British Ecological Society Annual Meeting introducing new users to Bayesian spatial modelling with <code>inlabru</code> and INLA: the <code>inlabru</code> workflow, the challenges of spatial data, and models for different spatial data structures, with two hands-on practicals. Co-taught with Sara Martino and Janine Illian.</p>
+            <ul class="workshop-topics">
+              <li>Spatial modelling</li>
+              <li>Bayesian inference</li>
+              <li>INLA / inlabru</li>
+            </ul>
+            <div class="workshop-links">
+              <a class="workshop-btn workshop-btn-primary" href="https://ecol-stats.github.io/inlabru_workshop/BES_workshop/docs/" target="_blank" rel="noopener">Workshop website →</a>
+              <a class="workshop-btn" href="https://github.com/ecol-stats/inlabru_workshop" target="_blank" rel="noopener">Materials on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="workshop-card">
+          <div class="workshop-preview">
+            <div class="workshop-preview-bar" aria-hidden="true">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="url">ecol-stats.github.io/inlabru_workshop/Tromso</span>
+            </div>
+            <div class="workshop-preview-frame">
+              <iframe src="https://ecol-stats.github.io/inlabru_workshop/Tromso/docs/" title="Preview of the workshop website" loading="lazy" tabindex="-1" aria-hidden="true" inert></iframe>
+            </div>
+            <a class="workshop-preview-link" href="https://ecol-stats.github.io/inlabru_workshop/Tromso/docs/" target="_blank" rel="noopener" aria-label="Open the workshop website"></a>
+          </div>
+          <div class="workshop-body">
+            <p class="workshop-meta">Tromsø, Norway &middot; 13&ndash;15 November 2025</p>
+            <h3 class="workshop-title"><a href="https://ecol-stats.github.io/inlabru_workshop/Tromso/docs/" target="_blank" rel="noopener">Spatial models for whale surveys with complex and non-systematic designs</a></h3>
+            <p class="workshop-desc">A workshop at the FRAM &ndash; High North Research Centre for Climate and the Environment introducing applied statisticians and quantitative ecologists to Bayesian spatial modelling with <code>inlabru</code> and INLA, motivated by whale surveys with complex, non-systematic designs. Co-taught with Sara Martino and Janine Illian.</p>
+            <ul class="workshop-topics">
+              <li>Marine mammal surveys</li>
+              <li>Spatial modelling</li>
+              <li>INLA / inlabru</li>
+            </ul>
+            <div class="workshop-links">
+              <a class="workshop-btn workshop-btn-primary" href="https://ecol-stats.github.io/inlabru_workshop/Tromso/docs/" target="_blank" rel="noopener">Workshop website →</a>
+              <a class="workshop-btn" href="https://ecol-stats.github.io/inlabru_workshop/Tromso/docs/slides/slides_1.html" target="_blank" rel="noopener">Lecture slides</a>
+              <a class="workshop-btn" href="https://ecol-stats.github.io/inlabru_workshop/Tromso/docs/practical1_compiler.html" target="_blank" rel="noopener">Practical</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+```
+
